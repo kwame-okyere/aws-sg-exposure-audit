@@ -1,0 +1,4 @@
+*.edit
+*live*.json
+__pycache__/
+sg_audit.json
